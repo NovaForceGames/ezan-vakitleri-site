@@ -1,1 +1,59 @@
-{"programs":[]}
+{
+  "programs": [
+    {
+      "id": "bedirhan-1",
+      "presenter": "Bedirhan Gökçe",
+      "topic": "Görüntülü Radyo",
+      "category": "sohbet",
+      "channelId": "UCa0sR41OJWJ0XKEIEmsoXjQ",
+      "channelUrl": "https://www.youtube.com/channel/UCa0sR41OJWJ0XKEIEmsoXjQ",
+      "weekday": 1,
+      "startTime": "22:00",
+      "durationMinutes": 90
+    },
+    {
+      "id": "bedirhan-2",
+      "presenter": "Bedirhan Gökçe",
+      "topic": "Görüntülü Radyo",
+      "category": "sohbet",
+      "channelId": "UCa0sR41OJWJ0XKEIEmsoXjQ",
+      "channelUrl": "https://www.youtube.com/channel/UCa0sR41OJWJ0XKEIEmsoXjQ",
+      "weekday": 2,
+      "startTime": "22:00",
+      "durationMinutes": 90
+    },
+    {
+      "id": "bedirhan-3",
+      "presenter": "Bedirhan Gökçe",
+      "topic": "Görüntülü Radyo",
+      "category": "sohbet",
+      "channelId": "UCa0sR41OJWJ0XKEIEmsoXjQ",
+      "channelUrl": "https://www.youtube.com/channel/UCa0sR41OJWJ0XKEIEmsoXjQ",
+      "weekday": 3,
+      "startTime": "22:00",
+      "durationMinutes": 90
+    },
+    {
+      "id": "bedirhan-4",
+      "presenter": "Bedirhan Gökçe",
+      "topic": "Görüntülü Radyo",
+      "category": "sohbet",
+      "channelId": "UCa0sR41OJWJ0XKEIEmsoXjQ",
+      "channelUrl": "https://www.youtube.com/channel/UCa0sR41OJWJ0XKEIEmsoXjQ",
+      "weekday": 4,
+      "startTime": "22:00",
+      "durationMinutes": 90
+    },
+    {
+      "id": "bedirhan-5",
+      "presenter": "Bedirhan Gökçe",
+      "topic": "Türkü Gecesi",
+      "category": "sohbet",
+      "channelId": "UCa0sR41OJWJ0XKEIEmsoXjQ",
+      "channelUrl": "https://www.youtube.com/channel/UCa0sR41OJWJ0XKEIEmsoXjQ",
+      "weekday": 5,
+      "startTime": "22:00",
+      "durationMinutes": 90
+    }
+  ]
+}
