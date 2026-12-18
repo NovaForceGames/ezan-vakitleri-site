@@ -27,6 +27,9 @@
  *
  *   {type:'ready'}          — the player is ready
  *   {type:'playing'}        — playback actually started
+ *   {type:'ended'}          — the video ended (the TV flow's
+ *                             auto-advance signal; a live stream
+ *                             never sends it)
  *   {type:'error', code:N}  — an in-player error (YouTube codes:
  *                             2 invalid parameter, 5 HTML5 error,
  *                             100 not found, 101/150 embed disabled,
@@ -70,6 +73,7 @@
     },
     onStateChange: function (event) {
       if (event.data === YT.PlayerState.PLAYING) post({ type: 'playing' });
+      else if (event.data === YT.PlayerState.ENDED) post({ type: 'ended' });
     },
     onError: function (event) {
       post({ type: 'error', code: event.data });
