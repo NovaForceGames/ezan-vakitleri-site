@@ -109,6 +109,171 @@
       "weekday": 4,
       "startTime": "21:45",
       "durationMinutes": 90
+    },
+    {
+      "id": "mctv-oglen-1",
+      "presenter": "MC TV",
+      "topic": "Gündem",
+      "category": "diger",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 1,
+      "startTime": "14:15",
+      "durationMinutes": 75
+    },
+    {
+      "id": "mctv-oglen-2",
+      "presenter": "MC TV",
+      "topic": "Gündem",
+      "category": "diger",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 2,
+      "startTime": "14:15",
+      "durationMinutes": 75
+    },
+    {
+      "id": "mctv-oglen-3",
+      "presenter": "MC TV",
+      "topic": "Gündem",
+      "category": "diger",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 3,
+      "startTime": "14:15",
+      "durationMinutes": 75
+    },
+    {
+      "id": "mctv-oglen-4",
+      "presenter": "MC TV",
+      "topic": "Gündem",
+      "category": "diger",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 4,
+      "startTime": "14:15",
+      "durationMinutes": 75
+    },
+    {
+      "id": "mctv-oglen-5",
+      "presenter": "MC TV",
+      "topic": "Gündem",
+      "category": "diger",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 5,
+      "startTime": "14:15",
+      "durationMinutes": 75
+    },
+    {
+      "id": "mctv-haber-1",
+      "presenter": "MC TV",
+      "topic": "Ana Haber",
+      "category": "diger",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 1,
+      "startTime": "18:30",
+      "durationMinutes": 40
+    },
+    {
+      "id": "mctv-haber-2",
+      "presenter": "MC TV",
+      "topic": "Ana Haber",
+      "category": "diger",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 2,
+      "startTime": "18:30",
+      "durationMinutes": 40
+    },
+    {
+      "id": "mctv-haber-3",
+      "presenter": "MC TV",
+      "topic": "Ana Haber",
+      "category": "diger",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 3,
+      "startTime": "18:30",
+      "durationMinutes": 40
+    },
+    {
+      "id": "mctv-haber-4",
+      "presenter": "MC TV",
+      "topic": "Ana Haber",
+      "category": "diger",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 4,
+      "startTime": "18:30",
+      "durationMinutes": 40
+    },
+    {
+      "id": "mctv-haber-5",
+      "presenter": "MC TV",
+      "topic": "Ana Haber",
+      "category": "diger",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 5,
+      "startTime": "18:30",
+      "durationMinutes": 40
+    },
+    {
+      "id": "mctv-acik-gorus-1",
+      "presenter": "MC TV",
+      "topic": "Açık Görüş",
+      "category": "sohbet",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 1,
+      "startTime": "20:30",
+      "durationMinutes": 75
+    },
+    {
+      "id": "mctv-acik-gorus-2",
+      "presenter": "MC TV",
+      "topic": "Açık Görüş",
+      "category": "sohbet",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 2,
+      "startTime": "20:30",
+      "durationMinutes": 75
+    },
+    {
+      "id": "mctv-acik-gorus-3",
+      "presenter": "MC TV",
+      "topic": "Açık Görüş",
+      "category": "sohbet",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 3,
+      "startTime": "20:30",
+      "durationMinutes": 75
+    },
+    {
+      "id": "mctv-acik-gorus-4",
+      "presenter": "MC TV",
+      "topic": "Açık Görüş",
+      "category": "sohbet",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 4,
+      "startTime": "20:30",
+      "durationMinutes": 75
+    },
+    {
+      "id": "mctv-acik-gorus-5",
+      "presenter": "MC TV",
+      "topic": "Açık Görüş",
+      "category": "sohbet",
+      "channelId": "UCTjE-96ZCJiOJ1eKMoMTFiQ",
+      "channelUrl": "https://www.youtube.com/@mc_tvresmi",
+      "weekday": 5,
+      "startTime": "20:30",
+      "durationMinutes": 75
     }
   ]
 }
