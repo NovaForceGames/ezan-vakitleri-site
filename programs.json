@@ -54,6 +54,61 @@
       "weekday": 5,
       "startTime": "22:00",
       "durationMinutes": 90
+    },
+    {
+      "id": "emine-1",
+      "presenter": "Emine Eroğlu",
+      "topic": "Hz. Pir Okumaları / Kalbin Zümrüt Tepeleri",
+      "category": "ders",
+      "channelId": "UCL8DzjUy5Mknf4iM3hrds-w",
+      "channelUrl": "https://www.youtube.com/channel/UCL8DzjUy5Mknf4iM3hrds-w",
+      "weekday": 1,
+      "startTime": "22:00",
+      "durationMinutes": 90
+    },
+    {
+      "id": "emine-2",
+      "presenter": "Emine Eroğlu",
+      "topic": "Mesnevî-i Nuriye Okumaları",
+      "category": "ders",
+      "channelId": "UCL8DzjUy5Mknf4iM3hrds-w",
+      "channelUrl": "https://www.youtube.com/channel/UCL8DzjUy5Mknf4iM3hrds-w",
+      "weekday": 3,
+      "startTime": "22:00",
+      "durationMinutes": 90
+    },
+    {
+      "id": "asim-1",
+      "presenter": "Asım Yıldırım",
+      "topic": "Gönül Teli",
+      "category": "sohbet",
+      "channelId": "UC8IV6IOfqy_Rzll-_jIkIQQ",
+      "channelUrl": "https://www.youtube.com/channel/UC8IV6IOfqy_Rzll-_jIkIQQ",
+      "weekday": 6,
+      "startTime": "22:00",
+      "durationMinutes": 120
+    },
+    {
+      "id": "asim-2",
+      "presenter": "Asım Yıldırım",
+      "topic": "Nur Meydanı",
+      "category": "sohbet",
+      "channelId": "UC8IV6IOfqy_Rzll-_jIkIQQ",
+      "channelUrl": "https://www.youtube.com/channel/UC8IV6IOfqy_Rzll-_jIkIQQ",
+      "weekday": 2,
+      "startTime": "21:00",
+      "durationMinutes": 90
+    },
+    {
+      "id": "asim-3",
+      "presenter": "Asım Yıldırım",
+      "topic": "Konuşma Zamanı",
+      "category": "sohbet",
+      "channelId": "UC8IV6IOfqy_Rzll-_jIkIQQ",
+      "channelUrl": "https://www.youtube.com/channel/UC8IV6IOfqy_Rzll-_jIkIQQ",
+      "weekday": 4,
+      "startTime": "21:45",
+      "durationMinutes": 90
     }
   ]
 }
