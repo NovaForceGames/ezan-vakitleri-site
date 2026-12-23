@@ -1,6 +1,17 @@
 {
   "programs": [
     {
+      "id": "herkul-media-20261223",
+      "presenter": "Herkul Media",
+      "topic": "Herkul Radyo",
+      "category": "sohbet",
+      "channelId": "UChmUbaYdhxmsTOEbl0Ob2IA",
+      "channelUrl": "https://www.youtube.com/channel/UChmUbaYdhxmsTOEbl0Ob2IA",
+      "oneOffDate": "2026-12-23",
+      "startTime": "17:33",
+      "durationMinutes": 60
+    },
+    {
       "id": "bedirhan-1",
       "presenter": "Bedirhan Gökçe",
       "topic": "Görüntülü Radyo",
