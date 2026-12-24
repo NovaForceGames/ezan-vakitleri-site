@@ -12,6 +12,39 @@
       "durationMinutes": 720
     },
     {
+      "id": "emine-20261224",
+      "presenter": "Emine Eroğlu",
+      "topic": "Namazlarla Diriliş (Üç Aylar Rehberi-2)",
+      "category": "ders",
+      "channelId": "UCL8DzjUy5Mknf4iM3hrds-w",
+      "channelUrl": "https://www.youtube.com/channel/UCL8DzjUy5Mknf4iM3hrds-w",
+      "oneOffDate": "2026-12-24",
+      "startTime": "22:00",
+      "durationMinutes": 60
+    },
+    {
+      "id": "emine-20261225",
+      "presenter": "Emine Eroğlu",
+      "topic": "Beraat Arınma ve Diriliş (Üç Aylar Rehberi-3)",
+      "category": "ders",
+      "channelId": "UCL8DzjUy5Mknf4iM3hrds-w",
+      "channelUrl": "https://www.youtube.com/channel/UCL8DzjUy5Mknf4iM3hrds-w",
+      "oneOffDate": "2026-12-25",
+      "startTime": "20:00",
+      "durationMinutes": 60
+    },
+    {
+      "id": "raindrops-20261225",
+      "presenter": "Raindrops TV",
+      "topic": "48 Yıllık Birikim: Hizmet Hareketi'nin Felsefesi ve Geleceği | Raindrops 25. Yıl",
+      "category": "sohbet",
+      "channelId": "UC7lxCthaiqkPpQvr17tGu1A",
+      "channelUrl": "https://www.youtube.com/channel/UC7lxCthaiqkPpQvr17tGu1A",
+      "oneOffDate": "2026-12-25",
+      "startTime": "18:00",
+      "durationMinutes": 60
+    },
+    {
       "id": "bedirhan-1",
       "presenter": "Bedirhan Gökçe",
       "topic": "Görüntülü Radyo",
