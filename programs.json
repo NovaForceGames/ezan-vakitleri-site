@@ -1,15 +1,15 @@
 {
   "programs": [
     {
-      "id": "herkul-media-20261224",
-      "presenter": "Herkul Media",
-      "topic": "Herkul Radyo",
+      "id": "asim-20261225",
+      "presenter": "Asım Yıldırım",
+      "topic": "BİR ZARÛRİ AÇIKLAMA ve KISACIK DERTLEŞME",
       "category": "sohbet",
-      "channelId": "UChmUbaYdhxmsTOEbl0Ob2IA",
-      "channelUrl": "https://www.youtube.com/channel/UChmUbaYdhxmsTOEbl0Ob2IA",
-      "oneOffDate": "2026-12-24",
-      "startTime": "14:36",
-      "durationMinutes": 720
+      "channelId": "UC8IV6IOfqy_Rzll-_jIkIQQ",
+      "channelUrl": "https://www.youtube.com/channel/UC8IV6IOfqy_Rzll-_jIkIQQ",
+      "oneOffDate": "2026-12-25",
+      "startTime": "01:00",
+      "durationMinutes": 60
     },
     {
       "id": "emine-20261225",
@@ -31,6 +31,17 @@
       "channelUrl": "https://www.youtube.com/channel/UC7lxCthaiqkPpQvr17tGu1A",
       "oneOffDate": "2026-12-25",
       "startTime": "18:00",
+      "durationMinutes": 60
+    },
+    {
+      "id": "emine-20261226",
+      "presenter": "Emine Eroğlu",
+      "topic": "Regaip Kandili Özel Programı",
+      "category": "sohbet",
+      "channelId": "UCL8DzjUy5Mknf4iM3hrds-w",
+      "channelUrl": "https://www.youtube.com/channel/UCL8DzjUy5Mknf4iM3hrds-w",
+      "oneOffDate": "2026-12-26",
+      "startTime": "22:00",
       "durationMinutes": 60
     },
     {
