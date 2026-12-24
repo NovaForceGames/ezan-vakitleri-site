@@ -1,17 +1,6 @@
 {
   "programs": [
     {
-      "id": "bedirhan-20261224",
-      "presenter": "Bedirhan Gökçe",
-      "topic": "SİZİN ŞİİRLERİNİZ",
-      "category": "sohbet",
-      "channelId": "UCa0sR41OJWJ0XKEIEmsoXjQ",
-      "channelUrl": "https://www.youtube.com/channel/UCa0sR41OJWJ0XKEIEmsoXjQ",
-      "oneOffDate": "2026-12-24",
-      "startTime": "22:00",
-      "durationMinutes": 90
-    },
-    {
       "id": "herkul-media-20261224",
       "presenter": "Herkul Media",
       "topic": "Herkul Radyo",
@@ -23,20 +12,9 @@
       "durationMinutes": 720
     },
     {
-      "id": "emine-20261224",
-      "presenter": "Emine Eroğlu",
-      "topic": "Namazlarla Diriliş (Üç Aylar Rehberi-2)",
-      "category": "ders",
-      "channelId": "UCL8DzjUy5Mknf4iM3hrds-w",
-      "channelUrl": "https://www.youtube.com/channel/UCL8DzjUy5Mknf4iM3hrds-w",
-      "oneOffDate": "2026-12-24",
-      "startTime": "22:00",
-      "durationMinutes": 60
-    },
-    {
       "id": "emine-20261225",
       "presenter": "Emine Eroğlu",
-      "topic": "Beraat Arınma ve Diriliş (Üç Aylar Rehberi-3)",
+      "topic": "Kalbin, Ruhun ve Sırrın Fethi",
       "category": "ders",
       "channelId": "UCL8DzjUy5Mknf4iM3hrds-w",
       "channelUrl": "https://www.youtube.com/channel/UCL8DzjUy5Mknf4iM3hrds-w",
@@ -47,7 +25,7 @@
     {
       "id": "raindrops-20261225",
       "presenter": "Raindrops TV",
-      "topic": "48 Yıllık Birikim: Hizmet Hareketi'nin Felsefesi ve Geleceği | Raindrops 25. Yıl",
+      "topic": "48 Yıllık İlim ve İrfan Sofrası | Çağlayan Dergisi 10. Yıla Özel Belgesel",
       "category": "sohbet",
       "channelId": "UC7lxCthaiqkPpQvr17tGu1A",
       "channelUrl": "https://www.youtube.com/channel/UC7lxCthaiqkPpQvr17tGu1A",
