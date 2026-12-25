@@ -1,17 +1,6 @@
 {
   "programs": [
     {
-      "id": "emine-20261225",
-      "presenter": "Emine Eroğlu",
-      "topic": "Kalbin, Ruhun ve Sırrın Fethi",
-      "category": "ders",
-      "channelId": "UCL8DzjUy5Mknf4iM3hrds-w",
-      "channelUrl": "https://www.youtube.com/channel/UCL8DzjUy5Mknf4iM3hrds-w",
-      "oneOffDate": "2026-12-25",
-      "startTime": "20:00",
-      "durationMinutes": 60
-    },
-    {
       "id": "emine-20261226",
       "presenter": "Emine Eroğlu",
       "topic": "Regaip Kandili Özel Programı",
